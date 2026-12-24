@@ -275,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0060-permutation-sequence](https://github.com/ietsonusharma109/leetcode_solution/tree/master/0060-permutation-sequence) |
 | [0202-happy-number](https://github.com/ietsonusharma109/leetcode_solution/tree/master/0202-happy-number) |
+| [0319-bulb-switcher](https://github.com/ietsonusharma109/leetcode_solution/tree/master/0319-bulb-switcher) |
 | [0384-shuffle-an-array](https://github.com/ietsonusharma109/leetcode_solution/tree/master/0384-shuffle-an-array) |
 | [0441-arranging-coins](https://github.com/ietsonusharma109/leetcode_solution/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ietsonusharma109/leetcode_solution/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -573,4 +574,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ietsonusharma109/leetcode_solution/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/ietsonusharma109/leetcode_solution/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
